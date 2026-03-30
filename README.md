@@ -1,7 +1,7 @@
 # TrustDrop v1.0 🛡️
 
 <p align="center">
-  <img src="assets/trustdrop_demo.gif" alt="TrustDrop Demo" width="600">
+  <img src="assets/demo.gif" alt="TrustDrop Demo" width="600">
 </p>
 
 A specialized Android automation tool for seamless CA certificate injection and system-level trust management. Designed to simplify SSL pinning bypass and dynamic analysis for security researchers.
