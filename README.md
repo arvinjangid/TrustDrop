@@ -25,3 +25,17 @@ A specialized Android automation tool for seamless CA certificate injection and 
 3. **Select the zip** → **Reboot** your device.
 4. **KSU Manager** → **Modules** → **TrustDrop** → tap **Open WebUI**
 5. **Tap Choose File** and select your CA certificate to inject.
+
+
+## 👤 Author
+
+**Arvin Jangid** *Security Researcher & Developer*
+
+
+<p align="left">
+  <a href="https://github.com/arvinjangid">
+    <img src="https://img.shields.io/badge/GitHub-arvinjangid-181717?style=for-the-badge&logo=github&logoColor=white" />
+  </a>
+</p>
+
+> **Crafted with care by [arvinjangid](https://github.com/arvinjangid)**
